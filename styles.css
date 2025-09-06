@@ -1,0 +1,87 @@
+.container {
+  width: 50%;
+  height: 100%;               
+  background-color: lightgray;
+  border-radius: 10px;
+  margin-bottom:10px;
+  display:flex;
+  flex-direction: column; /* organiza en columnas */
+  align-items: center;
+  padding: 10px;
+}
+
+.fila {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.hijo {
+  background-color: rgb(126, 15, 108);;
+  border-radius: 5px;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* estilos individuales */
+.A { 
+    width: 100%; 
+    height: 100px; 
+    background-color: rgb(243, 99, 216);
+  }
+
+.B { 
+  width: 470px;
+  height: 130px;
+  margin-top: 50px;       /* lo baja un poco */
+  background-color: rgb(126, 15, 108);
+  align-self: center;     /* se queda al centro */
+  margin-top: 25px;       /* para bajarlo */
+}
+
+.C { 
+  width: 50%;
+  height: 110px;
+  align-self: flex-end;   /* se va a la derecha */
+  margin-right: -210px;     /* opcional: espacio de F */
+  background-color: rgb(126, 15, 108);
+  margin-top: 35px;       /* para bajarlo un poco */
+}
+
+.D { 
+  width: 50%;
+  height: 110px;
+  align-self: flex-start; /* sigue a la izquierda */
+  margin-left: -210px;      /* opcional: espacio de E */
+  background-color: rgb(126, 15, 108);
+  margin-top: -px;
+
+}
+
+.E{
+  width: 18%;   
+  height: 430px;
+  background-color: rgb(126, 15, 108);
+  /*margin-right: 100px; /* separa de D */
+}
+
+.F {
+  width: 18%;  
+  height: 430px;
+  background-color: rgb(126, 15, 108);
+ /* margin-left: 100px; /* separa de C */
+}
+
+/* columna central para C, D, B */
+/*.centro {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* antes estaba stretch */
+  /*position: relative;
+}
